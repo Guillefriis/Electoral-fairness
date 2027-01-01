@@ -1,4 +1,4 @@
-setwd("C:/Users/Guillermo/Dropbox/UC3M/B1_Course1/B1_SocAn_RD_Paper/A3_Analyses")
+setwd("")
 
 library(tidyverse)
 library(lmtest)
