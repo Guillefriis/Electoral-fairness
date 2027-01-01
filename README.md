@@ -1,6 +1,6 @@
 # Electoral fairness
 
-R scripts accompanying the research proposal *What explains confidence in electoral fairness among Vox voters? A survey experiment and interviews in Sevilla and Las Palmas*, by Guillermo Friis.
+R scripts accompanying the research proposal *What explains electoral fairness perception among Vox voters? Assessing the role of interpersonal trust and social media endorsement in fraud claims credibility*, by Guillermo Friis.
 
 ## Scripts
 
@@ -11,4 +11,4 @@ R scripts accompanying the research proposal *What explains confidence in electo
 
 The first script requires the EQI24 individual-level dataset (`qog_eqi_ind_24.csv`). It downloads the geographical boundaries from Eurostat's GISCO service for the provincial map. The second requires the survey response file (`2026_12_23_Simulated_Survey_Responses.csv` for the simulated dataset).
 
-The scripts retain their original file paths. Adjust the working directory and input paths to your local setup. The required R packages are listed in each script. Input datasets and analysis outputs are not included in this repository.
+Adjust the working directory and input paths to your local setup. The required R packages are listed in each script. Input datasets and analysis outputs are not included in this repository.
